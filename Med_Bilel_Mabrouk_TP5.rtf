@@ -1,0 +1,60 @@
+{\rtf1\ansi\ansicpg1252\deff0
+{\fonttbl{\f0\fswiss\fcharset0 Calibri;}{\f1\fmodern\fcharset0 Consolas;}}
+{\colortbl ;\red31\green78\blue121;\red89\green89\blue89;\red242\green242\blue242;\red192\green0\blue0;}
+\paperw11906\paperh16838\margl1134\margr1134\margt1134\margb1134
+\f0\fs22
+
+\pard\qc\b\fs32\cf1 Compte Rendu - TP5\par
+\fs26 Intents Explicites et Implicites (Calcul d'IMC)\par
+\b0\fs22\cf2 D\'e9partement d'informatique et de communication - Ann\'e9e Universitaire : 2026-2027\par
+\pard\sa120\par
+
+\trowd\trgaph108\trleft0
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\clcbpat3\cellx3200
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx9600
+\pard\intbl\b\cf0 Mati\'e8re\b0\cell D\'e9veloppement Mobile\cell\row
+\trowd\trgaph108\trleft0
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\clcbpat3\cellx3200
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx9600
+\pard\intbl\b Fili\'e8re\b0\cell LSI3\cell\row
+\trowd\trgaph108\trleft0
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\clcbpat3\cellx3200
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx9600
+\pard\intbl\b Enseignante\b0\cell Fourati H\'e9la\cell\row
+\trowd\trgaph108\trleft0
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\clcbpat3\cellx3200
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx9600
+\pard\intbl\b \'c9tudiant\b0\cell Mohamed Bilel Mabrouk\cell\row
+\trowd\trgaph108\trleft0
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\clcbpat3\cellx3200
+\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx9600
+\pard\intbl\b Lien GitHub\b0\cell [https://github.com/votre-username/med_bilel_mabrouk_TP5_IMC]\cell\row
+
+\pard\sa160\par
+\pard\sb160\sa80\b\fs26\cf1 Objectifs du TP\b0\fs22\cf0\par
+\pard\li360\sa60 - Passer d'une activit\'e9 \'e0 une autre avec un Intent explicite et transf\'e9rer des donn\'e9es.\par
+- D\'e9clencher le composeur t\'e9l\'e9phonique (num\'e9ro 123) via un Intent implicite ({\f1 ACTION_DIAL}).\par
+- G\'e9rer les ressources de couleurs ({\f1 colors.xml}) et la coloration dynamique avec {\f1 setTextColor()}.\par
+
+\pard\sb200\sa80\b\fs26\cf1 I. Ressources et interfaces graphiques (IHM)\b0\fs22\cf0\par
+\pard\sb100\sa60\b 1. Couleurs ({\f1 colors.xml}) et Activit\'e9 1 ({\f1 activity_main.xml})\b0\par
+\pard\sa100 Les couleurs {\f1 colorPrimary}, {\f1 colorPrimaryDark}, {\f1 colorAccent}, {\f1 colorRed}, {\f1 colorGreen} et {\f1 colorOrange} ont \'e9t\'e9 d\'e9finies dans {\f1 res/values/colors.xml}. L'interface {\f1 activity_main.xml} contient trois {\f1 EditText} ({\f1 etPrenom}, {\f1 etPoids}, {\f1 etTaille}), un {\f1 RadioGroup} ({\f1 rbHomme}, {\f1 rbFemme}) et le bouton {\f1 btnCalculer} ("CALCULER").\par
+\pard\qc\sb100\sa160\b\cf4 [INS\'c9RER CAPTURE D'\'c9CRAN 1 : colors.xml et interface activity_main.xml]\b0\cf0\par
+
+\pard\sb100\sa60\b 2. Activit\'e9 2 ({\f1 activity_resultat.xml})\b0\par
+\pard\sa100 Interface compos\'e9e de deux {\f1 TextView} ({\f1 textIMC} et {\f1 textETAT}) et de deux boutons : {\f1 btnBack} ("RETOUR") et {\f1 btnCall} ("Appeler 123").\par
+\pard\qc\sb100\sa160\b\cf4 [INS\'c9RER CAPTURE D'\'c9CRAN 2 : Interface activity_resultat.xml]\b0\cf0\par
+
+\pard\sb200\sa80\b\fs26\cf1 II. Logique Java et Intents\b0\fs22\cf0\par
+\pard\sb100\sa60\b 1. Calcul d'IMC et Intent explicite ({\f1 MainActivity.java})\b0\par
+\pard\sa100 Au clic sur {\f1 btnCalculer}, l'application calcule {\f1 IMC = poids / (taille * taille)}, d\'e9termine la civilit\'e9 ("Monsieur" / "Madame") et lance {\f1 ResultatActivity} via un {\f1 Intent} explicite en transmettant {\f1 prenom}, {\f1 civilite} et {\f1 imc}.\par
+\pard\qc\sb100\sa160\b\cf4 [INS\'c9RER CAPTURE D'\'c9CRAN 3 : Code Java de MainActivity.java]\b0\cf0\par
+
+\pard\sb100\sa60\b 2. R\'e9sultat, couleur dynamique, Retour et Intent implicite ({\f1 ResultatActivity.java})\b0\par
+\pard\sa100 {\f1 ResultatActivity} affiche la valeur de l'IMC dans {\f1 textIMC} et l'interpr\'e9tation OMS dans {\f1 textETAT} avec la couleur adapt\'e9e ({\f1 colorOrange} pour Maigreur/Surpoids, {\f1 colorGreen} pour Normal, {\f1 colorRed} pour Ob\'e9sit\'e9). Le bouton {\f1 btnBack} appelle {\f1 finish()} et {\f1 btnCall} lance l'Intent implicite {\f1 Intent.ACTION_DIAL} vers {\f1 tel:123}.\par
+\pard\qc\sb100\sa160\b\cf4 [INS\'c9RER CAPTURE D'\'c9CRAN 4 : Code Java de ResultatActivity.java]\b0\cf0\par
+\pard\qc\sb60\sa160\b\cf4 [INS\'c9RER CAPTURE D'\'c9CRAN 5 : Ex\'e9cution (saisie, r\'e9sultat color\'e9 et composeur 123)]\b0\cf0\par
+
+\pard\sb200\sa80\b\fs26\cf1 Conclusion\b0\fs22\cf0\par
+\pard\sa100 Ce TP5 a permis de mettre en pratique les Intents explicites pour le passage de donn\'e9es entre activit\'e9s et les Intents implicites ({\f1 ACTION_DIAL}) pour interagir avec les composants du syst\'e8me Android.\par
+}
